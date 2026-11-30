@@ -21,7 +21,7 @@ export default function Document() {
                 j.async=true;
                 j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
                 f.parentNode.insertBefore(j,f);
-              })(window,document,'script','dataLayer','GTM-KWVVK328');
+              })(window,document,'script','dataLayer','GTM-T4P5XLQT');
             `,
           }}
         />
@@ -32,7 +32,7 @@ export default function Document() {
         {/* Google Tag Manager (noscript) */}
         <noscript>
           <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-KWVVK328"
+            src="https://www.googletagmanager.com/ns.html?id=GTM-T4P5XLQT"
             height="0"
             width="0"
             style={{ display: "none", visibility: "hidden" }}
